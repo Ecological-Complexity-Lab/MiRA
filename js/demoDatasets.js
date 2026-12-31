@@ -33,7 +33,7 @@ export const DATASET_INFO = {
         domain: 'Ecology',
         mlType: 'spatial',
         name: 'Canary Islands pollination network',
-        citation: 'Vitali et al. 2024',
+        citation: 'Vitali et al. 2024; Trøjelsgaard et al. 2015',
         doi: 'https://doi.org/10.1111/1365-2656.14174',
         dataDoi: 'https://doi.org/10.5061/dryad.76173',
         dataLabel: 'Data originally from Trøjelsgaard et al. 2015:',
