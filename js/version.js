@@ -7,4 +7,4 @@
  * that this file and the other mentions (README, about.html, index.html,
  * the manual) match it.
  */
-export const MIRA_VERSION = '1.2.1';
+export const MIRA_VERSION = '1.2.2';

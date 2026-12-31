@@ -3,8 +3,10 @@
 Changes between versions, newest first. To cite a specific version, use its
 Zenodo record (all versions: [10.5281/zenodo.22096810](https://doi.org/10.5281/zenodo.22096810)).
 
-## Unreleased
+## 1.2.2 — 2026-12-31
 
+- The Canary Islands example also credits the original data source, Trøjelsgaard et al. 2015, in the
+  list of examples, its info view, the manual and the plant–pollinator tutorial.
 - **Feedback by email.** Next to *Open on GitHub*, *Send us an email* shows the address, subject and
   message (with the technical details, if included), each with a Copy button, to paste into a new
   email; no GitHub account needed.
