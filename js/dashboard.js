@@ -327,13 +327,14 @@ export class Dashboard {
             for (const n of setBNodes) nodeSetMap.set(n, 'B');
         }
 
-        const allNodeNames = m.nodes.map(n => n.node_name);
+        // One entry per physical node: m.nodes can list a node once per layer.
+        const allNodeNames = [...nodeParticipation.keys()];
         const sortedNodes  = this._sortNodes(allNodeNames, nodeParticipation, setANodes, setBNodes);
 
         return {
             isDir, isBipartite,
             setALabel, setBLabel, setANodes, setBNodes, nodeSetMap,
-            totalNodes: m.nodes.length, totalLayers: layerNames.length,
+            totalNodes: allNodeNames.length, totalLayers: layerNames.length,
             totalIntra: m.intralayerLinks.length, totalInter: m.interlayerLinks.length,
             hasInterlayer: m.interlayerLinks.length > 0,
             directedIntra: m.directed ?? false,
