@@ -5,6 +5,8 @@ Zenodo record (all versions: [10.5281/zenodo.22096810](https://doi.org/10.5281/z
 
 ## Unreleased
 
+- The Canary Islands example also credits the original data source, Trøjelsgaard et al. 2015, in the
+  example dialog and the manual.
 - **Feedback by email.** Next to *Open on GitHub*, *Send us an email* shows the address, subject and
   message (with the technical details, if included), each with a Copy button, to paste into a new
   email; no GitHub account needed.
