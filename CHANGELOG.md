@@ -8,6 +8,10 @@ Zenodo record (all versions: [10.5281/zenodo.22096810](https://doi.org/10.5281/z
 - **Feedback by email.** Next to *Open on GitHub*, *Send us an email* shows the address, subject and
   message (with the technical details, if included), each with a Copy button, to paste into a new
   email; no GitHub account needed.
+- **Dashboard: number of physical nodes.** In networks whose data list a node once per layer, the
+  Summary counted it once per layer, and the node presence matrix repeated it. Each physical node now
+  counts once: the Canary Islands example has 235 physical nodes (it showed 385), the Chilean food
+  web 106 (it showed 318). No other number in the Dashboard changes.
 
 ## 1.2.1 — 2026-11-25
 
